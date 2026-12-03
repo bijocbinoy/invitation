@@ -13,7 +13,7 @@
   {
     id: 'maula',
     title: 'maula',
-    src: 'maula.mp3'
+    src: 'Ashiq-Ayishaaa-Wedding-main/kalyanam invi/maula.mp3'
   }
 ];
 
